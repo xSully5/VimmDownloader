@@ -1,0 +1,4 @@
+playwright
+py7zr
+python-dotenv
+requests

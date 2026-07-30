@@ -1,0 +1,64 @@
+# ==========================
+# Python
+# ==========================
+
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+
+# ==========================
+# Environment / Secrets
+# ==========================
+
+.env
+scripts/romm_create_master_log.py
+
+
+# ==========================
+# Project Data
+# ==========================
+
+# ROM files
+roms/
+
+#
+scripts/tools/
+scripts/__pycache__/*
+
+# Local databases
+databases/*.db
+databases/backup/*
+databases/*.csv
+
+# ==========================
+# Logs
+# ==========================
+
+logs/*.log
+
+
+# ==========================
+# OS Files
+# ==========================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+
+# ==========================
+# Temporary Files
+# ==========================
+
+*.tmp
+*.bak
+*.swp
