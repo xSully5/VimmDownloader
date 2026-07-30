@@ -95,7 +95,7 @@ def load_master_vault_log():
 
     rows = conn.execute("""
         SELECT vault_id, system, filename
-        FROM vault_log
+        FROM master_vault_log
     """).fetchall()
 
     conn.close()
